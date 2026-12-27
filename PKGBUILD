@@ -5,7 +5,7 @@ pkgver=1
 pkgrel=2
 pkgdesc='Lista de servidores de core_repo'
 arch=('any')
-url='https://github.com/archlatam'
+url='https://github.com/archlatam/sourcecorearch-mirrorlist'
 license=('GPL-3.0-or-later')
 backup=('etc/pacman.d/sourcecorearch-mirrorlist')
 
